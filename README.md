@@ -46,9 +46,11 @@
 
 ---
 
-### 📊 GitHub Stats
+<div align="center">
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ilvirtuoso&theme=tokyonight" alt="GitHub Stats" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ilvirtuoso&theme=tokyonight" alt="Top Languages" />
+</div>
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ilvirtuoso&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilvirtuoso&layout=compact&langs_count=7&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=ilvirtuoso&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
